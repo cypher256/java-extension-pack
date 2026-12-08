@@ -136,9 +136,14 @@
 		"@xhmikosr/decompress": "^11.1.4",
 		"axios": "^1",
 		"compare-versions": "^6",
-		"glob": "^11",
+		"glob": "^15",
 		"jdk-utils": "^0",
 		"lodash": "^4"
+	},
+	"overrides": {
+		"@vscode/l10n-dev": {
+			"glob": "$glob"
+		}
 	},
 	"volta": {
 		"node": "20.19.0",
