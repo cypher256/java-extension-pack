@@ -125,7 +125,6 @@
 		"@types/node": "^22",
 		"@types/vscode": "^1.92.0",
 		"@types/which": "^3",
-		"@vscode/l10n-dev": "^0",
 		"esbuild": "^0",
 		"eslint": "^10.13.0",
 		"typescript": "^5.8",
@@ -139,11 +138,6 @@
 		"glob": "^15",
 		"jdk-utils": "^0",
 		"lodash": "^4"
-	},
-	"overrides": {
-		"@vscode/l10n-dev": {
-			"glob": "$glob"
-		}
 	},
 	"volta": {
 		"node": "20.19.0",
