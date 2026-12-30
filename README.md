@@ -20,6 +20,7 @@ GitHub Issues
 
 From the Same Author
   * [3R Harness](https://github.com/cypher256/3r-harness): A guide to AI coding where one AI builds and AIs from other providers review, so you don't have to read the code.
+  * [Markblink](https://chromewebstore.google.com/detail/gedabfjogljejpplkeimpjnlmmdphkil): A fast and safe Markdown viewer for Chrome. Your documents stay on your device. ([GitHub](https://github.com/cypher256/markblink))
 
 <br>
 
